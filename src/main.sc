@@ -1,6 +1,9 @@
 require: slotfilling/slotFilling.sc
   module = sys.zb-common
 theme: /main
+    
+    state: Start
+        q!: $regex</start>
 
     state: /hello
         intent: hello

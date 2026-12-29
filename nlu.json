@@ -57,8 +57,6 @@
     "enabled" : true,
     "shared" : false,
     "phrases" : [ {
-      "text" : "привет"
-    }, {
       "text" : "Погода"
     }, {
       "text" : "погода"
