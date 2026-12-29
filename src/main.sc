@@ -2,22 +2,20 @@ require: slotfilling/slotFilling.sc
   module = sys.zb-common
 theme: /
 
-    state: Start
-        q!: $regex</start>
-        a: Начнём.
+    state: /hello
+        intent: hello
+        say: Привет! Я бот-помощник. Могу рассказать о погоде и курсах валют. Чем помочь?
 
-    state: Hello
-        intent!: /привет
-        a: Привет привет
+    state: /weather
+        intent: weather
+        say: Сегодня переменная облачность, без осадков, температура около +2 градусов.
+    
+    state: /currency
+        intent: currency
+        say: Курсы валют на сегодня: доллар - 82 рубля, евро - 87 рублей.
+    
+    state: /NoMatch
+        say: Извините, я не распознал ваш запрос. Я умею рассказывать о погоде и курсах валют.
+        
 
-    state: Bye
-        intent!: /пока
-        a: Пока пока
 
-    state: NoMatch
-        event!: noMatch
-        a: Я не понял. Вы сказали: {{$request.query}}
-
-    state: Match
-        event!: match
-        a: {{$context.intent.answer}}
