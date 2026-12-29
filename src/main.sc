@@ -6,15 +6,15 @@ theme: /main
         q!: $regex</start>
         a: "Привет! Я бот-помощник. Могу рассказать о погоде и курсах валют. Чем помочь?"
     state: /hello
-        intent: hello
+        intent: /hello
         a: "Привет! Я бот-помощник. Могу рассказать о погоде и курсах валют. Чем помочь?"
 
     state: /weather
-        intent: weather
+        intent: /weather
         a: "Сегодня переменная облачность, без осадков, температура около +2 градусов."
 
     state: /currency
-        intent: currency
+        intent: /currency
         a: "Курсы валют на сегодня - доллар 82 рубля, евро 87 рублей."
 
     state: /NoMatch
