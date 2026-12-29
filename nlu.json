@@ -23,26 +23,94 @@
     }
   },
   "intents" : [ {
-    "path" : "/пока",
-    "enabled" : true,
-    "shared" : false,
-    "phrases" : [ {
-      "text" : "пока"
-    } ],
-    "classificationRules" : {
-      "refs" : [ ]
-    },
-    "priority" : 0
-  }, {
-    "path" : "/привет",
+    "path" : "/hello",
     "enabled" : true,
     "shared" : false,
     "phrases" : [ {
       "text" : "привет"
+    }, {
+      "text" : "Привет"
+    }, {
+      "text" : "здравствуй"
+    }, {
+      "text" : "Здравствуй"
+    }, {
+      "text" : "Добрый день"
+    }, {
+      "text" : "добрый день"
+    }, {
+      "text" : "Доброе утро"
+    }, {
+      "text" : "доброе утро"
+    }, {
+      "text" : "Добрый вечер"
+    }, {
+      "text" : "добрый вечер"
     } ],
     "classificationRules" : {
       "refs" : [ ]
     },
+    "patterns" : [ ],
+    "priority" : 0
+  }, {
+    "path" : "/weather",
+    "enabled" : true,
+    "shared" : false,
+    "phrases" : [ {
+      "text" : "привет"
+    }, {
+      "text" : "Погода"
+    }, {
+      "text" : "погода"
+    }, {
+      "text" : "Прогноз погоды"
+    }, {
+      "text" : "прогноз погоды"
+    }, {
+      "text" : "Какая погода "
+    }, {
+      "text" : "какая погода"
+    }, {
+      "text" : "что по погоде"
+    }, {
+      "text" : "Что по погоде"
+    }, {
+      "text" : "Погода на сегодня"
+    }, {
+      "text" : "погода на сегодня"
+    } ],
+    "classificationRules" : {
+      "refs" : [ ]
+    },
+    "patterns" : [ ],
+    "priority" : 0
+  }, {
+    "path" : "/currency",
+    "enabled" : true,
+    "shared" : false,
+    "phrases" : [ {
+      "text" : "курс валют"
+    }, {
+      "text" : "курс"
+    }, {
+      "text" : "валюта"
+    }, {
+      "text" : "сколько стоит доллар"
+    }, {
+      "text" : "сколько стоит евро"
+    }, {
+      "text" : "курс рубля"
+    }, {
+      "text" : "курс на сегодня "
+    }, {
+      "text" : "курс евро"
+    }, {
+      "text" : "курс доллара"
+    } ],
+    "classificationRules" : {
+      "refs" : [ ]
+    },
+    "patterns" : [ ],
     "priority" : 0
   } ],
   "entities" : [ ],
